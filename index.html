@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>First Garage WA Blaster</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<div class="card">
+<h1>First Garage <span>WA Blaster</span></h1>
+<p>Gunakan kode <b>(nama Resto)</b> untuk personalisasi otomatis.</p>
+<textarea id="pesan" placeholder="Halo (nama Resto), kami ingin menawarkan layanan pembuatan website profesional..."></textarea>
+</div>
+<div class="card">
+<div class="form">
+<input id="nama" placeholder="Nama Restoran">
+<input id="nomor" placeholder="Nomor WhatsApp">
+<button onclick="tambah()">Tambah Target</button>
+</div>
+<table>
+<thead><tr><th>Restoran</th><th>Nomor</th><th>Aksi</th></tr></thead>
+<tbody id="list"></tbody>
+</table>
+</div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
